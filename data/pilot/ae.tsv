@@ -1,0 +1,21 @@
+USUBJID	AETERM	AEBODSYS	AESER	AEREL	AEOUT
+SUBJ-001	Headache	Nervous System Disorders	N	N	RESOLVED
+SUBJ-002	Dizziness	Nervous System Disorders	N	Y	ONGOING
+SUBJ-003	Nausea	Gastrointestinal Disorders	N	N	RESOLVED
+SUBJ-004	Myocardial Infarction	Cardiac Disorders	Y	Y	RESOLVED
+SUBJ-005	Hypotension	Vascular Disorders	N	Y	RESOLVED
+SUBJ-006	Palpitations	Cardiac Disorders	N	N	RESOLVED
+SUBJ-007	Fatigue	General Disorders	N	N	RESOLVED
+SUBJ-008	Hypertension	Vascular Disorders	N	N	ONGOING
+SUBJ-009	Syncope	Nervous System Disorders	N	Y	RESOLVED
+SUBJ-010	Chest Pain	Cardiac Disorders	N	Y	RESOLVED
+SUBJ-011	Vomiting	Gastrointestinal Disorders	N	N	RESOLVED
+SUBJ-012	Diarrhoea	Gastrointestinal Disorders	N	N	RESOLVED
+SUBJ-013	Arrhythmia	Cardiac Disorders	N	Y	ONGOING
+SUBJ-014	Thromboembolism	Vascular Disorders	Y	Y	ONGOING
+SUBJ-015	Cardiac arrest	Cardiac Disorders	Y	N	FATAL
+SUBJ-001	Headache	Nervous System Disorders	N	N	RESOLVED
+SUBJ-002	Dizziness	Nervous System Disorders	N	N	RESOLVED
+SUBJ-005	Hypotension	Vascular Disorders	N	Y	RESOLVED
+SUBJ-006	Palpitations	Cardiac Disorders	N	N	RESOLVED
+SUBJ-009	Syncope	Nervous System Disorders	N	Y	RESOLVED

@@ -1,0 +1,41 @@
+SubjectID,VisitName,TreatmentArm,SystolicBP,DiastolicBP,HeartRate,Temperature,Diagnosis,DiagnosisCode,Age,Sex
+RA001-001,Screening,Active,131,82,74,36.7,Rheumatoid Arthritis,M06.9,54,F
+RA001-001,Day 1,Active,129,80,73,36.8,Rheumatoid Arthritis,M06.9,54,F
+RA001-001,Week 4,Active,128,79,72,36.8,Rheumatoid Arthritis,M06.9,54,F
+RA001-001,Week 12,Active,123,78,71,36.8,Rheumatoid Arthritis,M06.9,54,F
+RA001-002,Screening,Active,132,85,76,36.9,Rheumatoid Arthritis,M06.9,61,M
+RA001-002,Day 1,Active,130,83,74,36.8,Rheumatoid Arthritis,M06.9,61,M
+RA001-002,Week 4,Active,129,82,73,36.9,Rheumatoid Arthritis,M06.9,61,M
+RA001-002,Week 12,Active,126,80,72,36.8,Rheumatoid Arthritis,M06.9,61,M
+RA001-003,Screening,Active,127,79,72,36.7,Rheumatoid Arthritis,M06.9,49,F
+RA001-003,Day 1,Active,130,81,74,36.8,Rheumatoid Arthritis,M06.9,49,F
+RA001-003,Week 4,Active,135,86,88,38.2,Rheumatoid Arthritis,M06.9,49,F
+RA001-003,Week 12,Active,125,80,78,36.9,Rheumatoid Arthritis,M06.9,49,F
+RA001-004,Screening,Active,130,82,75,36.7,Rheumatoid Arthritis,M06.9,45,M
+RA001-004,Day 1,Active,131,83,76,36.8,Rheumatoid Arthritis,M06.9,45,M
+RA001-004,Week 4,Active,129,81,74,36.8,Rheumatoid Arthritis,M06.9,45,M
+RA001-004,Week 12,Active,122,79,73,36.8,Rheumatoid Arthritis,M06.9,45,M
+RA001-005,Screening,Active,128,80,71,36.6,Rheumatoid Arthritis,M06.9,38,F
+RA001-005,Day 1,Active,127,79,70,36.7,Rheumatoid Arthritis,M06.9,38,F
+RA001-005,Week 4,Active,129,80,72,36.8,Rheumatoid Arthritis,M06.9,38,F
+RA001-005,Week 12,Active,128,81,72,36.8,Rheumatoid Arthritis,M06.9,38,F
+RA001-006,Screening,Placebo,131,82,74,36.8,Rheumatoid Arthritis,M06.9,57,F
+RA001-006,Day 1,Placebo,132,83,75,36.8,Rheumatoid Arthritis,M06.9,57,F
+RA001-006,Week 4,Placebo,130,82,74,36.9,Rheumatoid Arthritis,M06.9,57,F
+RA001-006,Week 12,Placebo,132,82,74,36.8,Rheumatoid Arthritis,M06.9,57,F
+RA001-007,Screening,Placebo,129,81,73,36.7,Rheumatoid Arthritis,M06.9,63,M
+RA001-007,Day 1,Placebo,128,80,72,36.7,Rheumatoid Arthritis,M06.9,63,M
+RA001-007,Week 4,Placebo,130,82,74,36.8,Rheumatoid Arthritis,M06.9,63,M
+RA001-007,Week 12,Placebo,129,81,73,36.9,Rheumatoid Arthritis,M06.9,63,M
+RA001-008,Screening,Placebo,126,79,71,36.7,Rheumatoid Arthritis,M06.9,52,F
+RA001-008,Day 1,Placebo,133,86,91,38.4,Rheumatoid Arthritis,M06.9,52,F
+RA001-008,Week 4,Placebo,129,81,74,36.8,Rheumatoid Arthritis,M06.9,52,F
+RA001-008,Week 12,Placebo,134,84,76,36.9,Rheumatoid Arthritis,M06.9,52,F
+RA001-009,Screening,Placebo,127,78,70,36.6,Rheumatoid Arthritis,M06.9,29,M
+RA001-009,Day 1,Placebo,128,79,71,36.7,Rheumatoid Arthritis,M06.9,29,M
+RA001-009,Week 4,Placebo,126,78,70,36.8,Rheumatoid Arthritis,M06.9,29,M
+RA001-009,Week 12,Placebo,126,79,71,36.8,Rheumatoid Arthritis,M06.9,29,M
+RA001-010,Screening,Placebo,130,82,74,36.7,Rheumatoid Arthritis,M06.9,66,F
+RA001-010,Day 1,Placebo,131,83,75,36.8,Rheumatoid Arthritis,M06.9,66,F
+RA001-010,Week 4,Placebo,129,81,74,36.8,Rheumatoid Arthritis,M06.9,66,F
+RA001-010,Week 12,Placebo,128,82,75,36.8,Rheumatoid Arthritis,M06.9,66,F
